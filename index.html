@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,8 +10,10 @@ html, body {
     overflow: hidden;
     background: black;
 }
-video {
+img {
     position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -20,24 +21,6 @@ video {
 </style>
 </head>
 <body>
-
-<video id="video" autoplay loop playsinline>
-    <source src="fvlcity.webm" type="video/webm">
-</video>
-
-<script>
-const video = document.getElementById("video");
-
-video.play().catch(() => {
-    video.muted = true;
-    video.play().catch(console.error);
-});
-
-document.addEventListener("click", () => {
-    video.muted = false;
-    video.play().catch(console.error);
-});
-</script>
-
+<img src="hurriyetgif.gif" alt="">
 </body>
 </html>
